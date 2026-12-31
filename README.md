@@ -63,7 +63,7 @@ The original acquisition script records ten period measurements by default and w
 - Thiago Freire de Oliveira
 - Clarice de Souza
 
-**Código / Acquisition code:** Raffael Costa de Figueiredo Pinto e Thiago Freire de Oliveira (conforme identificação no código original).
+**Código / Acquisition code:** Raffael Costa de Figueiredo Pinto e Thiago Freire de Oliveira.
 
 ## Como citar / Citation
 
